@@ -1,1 +1,7 @@
-Welcome to the arc-dev-guide wiki!
+TODO:
+
+* git branches
+* PRs, reviews and merges
+* CI and automated build
+* components requirements (demo, tests, docs)
+
